@@ -1,0 +1,2 @@
+# redbook-legal
+Privacy Policy
